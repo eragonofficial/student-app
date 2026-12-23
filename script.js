@@ -1,5 +1,5 @@
 // MockAPI manzilingizni shu yerga qo'ying (agar bo'lmasa, 11-amaliydagisini ishlating)
-const API_URL = "https://example.mockapi.io/api/v1/students";
+const API_URL = "https://6b2b8ec5834721165eb54795.mockapi.io/api/v1/students";
 
 // 9-topshiriq: GET - barcha talabalarni olish
 function getStudents() {
